@@ -9,7 +9,7 @@ from typing import List, Dict, Optional, Tuple
 from dataclasses import dataclass, field
 from urllib.parse import quote as url_quote
 
-email = "peter_raeth@juno.com"
+email = "<your email goes here>"
 
 
 # =============================================================================
