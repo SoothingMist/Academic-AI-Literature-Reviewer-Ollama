@@ -6,9 +6,9 @@ Here is the [Grok](https://console.x.ai) version of of this sub-project. For now
 
 Grok pricing is fairly low for these two models:
 
-  MODEL                             Price per Million Input Tokens    Price per Million Output Tokens
-  - grok-4.20-0309-non-reasoning      $1.2500                           $2.5000
-  - grok-4.20-0309-reasoning          $1.2500                           $2.5000
+ | MODEL                           |  Price per Million Input Tokens |   Price per Million Output Tokens
+  - grok-4.20-0309-non-reasoning   |   $1.2500                       |    $2.5000
+  - grok-4.20-0309-reasoning       |   $1.2500                       |    $2.5000
   
 Have only used the non-reasoning model so far. The reasoning model also charges for reasoning tokens so it is actually more expensive to use. If you want to have a go at the Grok API, [see their quickstart](https://docs.grok.com/developers/quickstart). Beyond that, their chatbot is very good at giving examples and answering questions.
 
