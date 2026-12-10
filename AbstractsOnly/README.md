@@ -1,7 +1,7 @@
 
 # Abstract Search, Download, Analyze, Summarize
 
-This sub-project is a simplified version of the full-paper version. It does not attempt a full literature review. Rather, it searches for open-access papers, dissertations, books, and other documents. Then it downloads their abstracts, and provides an overall summary. (Presently, only papers are included.)
+This sub-project is a simplified version of the full-paper version. It does not attempt a full literature review. Rather, it searches for open-access papers, dissertations, books, and other documents. Then it downloads their abstracts, and provides an overall summary. (Presently, only papers are included.) Results are found in the Database directory. See the html and md files. When starting a new run, rename the Database directory.
 
 There are two versions: One for Ollama and another for Grok. The Ollama version is not nearly as far advanced as the one for Grok. The reason is that Ollama, with the equipment on hand, too hours to work with just a few abstracts. That is not a solution for moving a project forward at a reasonable pace.
 
