@@ -8,8 +8,8 @@ from email_validator import EmailNotValidError, validate_email
 MODEL = "grok-4.20-0309-non-reasoning"
 
 LLM_SERVER = OpenAI(
-    api_key=os.environ["XAI_API_KEY"],
-    base_url="https://api.x.ai/v1",
+    api_key=os.environ["XAI_API_KEY"], # system variable holding your Grok API key
+    base_url="https://api.x.ai/v1",    # web address of the API's entry point
 )
 
 TEMPERATURE = 0.0 # near-deterministic token choice
@@ -63,7 +63,7 @@ TOTAL_OUTPUT_TOKENS = 0
 
 # Email address for request headers.
 # If this is not valid, you could end up cut off.
-EMAIL = "peter_raeth@juno.com"
+EMAIL = "<your email address goes here>"
 try:
   # check_deliverability=True queries DNS to ensure the domain accepts mail
   validate_email(EMAIL, check_deliverability=True)
